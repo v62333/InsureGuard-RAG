@@ -1,0 +1,8 @@
+anthropic>=0.34.0
+chromadb>=0.5.0
+pypdf>=4.0.0
+rank_bm25>=0.2.2
+python-dotenv>=1.0.0
+numpy>=1.24.0
+tiktoken>=0.7.0
+sentence-transformers>=3.0.0
